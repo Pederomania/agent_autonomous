@@ -1,0 +1,25 @@
+[project]
+name = "agent-autonomous"
+version = "0.1.0"
+<<<<<<< HEAD
+description = "Agente IAAutónomo con patrón Plan-And-Act"
+=======
+description = "Autonomous AI Agent with Plan-And-Act pattern"
+>>>>>>> 6cc640113baaec81d50bcd24ac5a288e867c6b95
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+agent = "src.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dependencies = [
+    "requests",
+]
